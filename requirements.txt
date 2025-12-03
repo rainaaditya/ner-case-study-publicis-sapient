@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+sklearn-crfsuite
+seqeval
+joblib
+pytest
+jupyter
